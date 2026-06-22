@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(cat jsconfig.json)",
-      "Bash(cat package.json)"
-    ]
-  }
-}
